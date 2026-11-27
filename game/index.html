@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gobble Dash: Turkey's Great Escape</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #2b1d0e; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  #wrap { text-align: center; }
+  canvas {
+    display: block;
+    width: 960px; height: 540px;
+    max-width: 96vw; max-height: 92vh;
+    background: #7da95c;
+    border: 4px solid #5a2d0c;
+    border-radius: 10px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+    cursor: crosshair;
+  }
+  #help {
+    color: #fff3d6; font: 14px/1.5 sans-serif; margin-top: 10px;
+  }
+  #help b { color: #ffd23e; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="540"></canvas>
+  <div id="help">Move <b>WASD / Arrows / Click</b> &nbsp;·&nbsp; Sprint <b>Shift</b> &nbsp;·&nbsp; Mute <b>M</b> &nbsp;·&nbsp; Restart <b>R</b></div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
